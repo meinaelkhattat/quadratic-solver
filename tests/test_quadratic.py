@@ -7,3 +7,11 @@ def test_two_distinct_real_roots():
     roots = solve(1, -3, 2)
 
     assert roots == pytest.approx((1.0, 2.0))
+
+
+
+
+def test_double_real_root():
+    roots = solve(1, -4, 4)
+
+    assert roots == pytest.approx((2.0,))    
